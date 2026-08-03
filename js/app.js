@@ -139,11 +139,15 @@ function renderOrdonnancesPage(){
     }
     const m = medById(l.med);
     if(!m) return "";
+    let exMarque = "";
+    if (m.marocNoms && m.marocNoms.length > 0) {
+      exMarque = ` <span style="font-weight:normal; font-size: 0.85em; color: var(--text-muted);">(ex: ${m.marocNoms[0].marque})</span>`;
+    }
     return `<a class="rx-line" href="medicaments.html?id=${m.id}" style="display:block">
-      <div class="dci">${m.dci}${l.alt ? ` <span class="badge">${l.alt}</span>`:""}</div>
+      <div class="dci">${m.dci}${exMarque}${l.alt ? ` <span class="badge">${l.alt}</span>`:""}</div>
       <div class="form">${l.presentation||""}</div>
       <div class="pos">${l.posologie||""}</div>
-      ${l.quantite?`<div class="qty">Qté : ${l.quantite}</div>`:""}
+      ${l.duree?`<div class="qty">Durée : ${l.duree}</div>`:""}
       ${l.note?`<div class="note">${l.note}</div>`:""}
     </a>`;
   }

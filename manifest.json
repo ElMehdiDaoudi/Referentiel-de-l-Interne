@@ -1,0 +1,16 @@
+{
+  "name": "Référentiel de l'Interne - Ordonnances",
+  "short_name": "Ordonnances",
+  "description": "Application de consultation d'ordonnances types pour internes en médecine.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#150f24",
+  "theme_color": "#150f24",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -84,211 +84,211 @@ const PATHOLOGIES = [
 /* Chaque ligne d'ordonnance référence un médicament par son id (voir data-medicaments.js) */
 const ORDONNANCES = [
 { pathologie:"constipation", lignes:[
-  {med:"lactulose", presentation:"sachet", posologie:"1 sachet x3/j (jusqu'à 3 sachets/j)", quantite:"1 boîte"}
+  {med:"lactulose", presentation:"sachet", posologie:"1 sachet x3/j (jusqu'à 3 sachets/j)", duree:"QSP 7 jours"}
 ]},
 { pathologie:"diarrhee-aigue", lignes:[
-  {med:"diosmectite", presentation:"sachet", posologie:"1 sachet x3/j (doubler la dose au début)", quantite:"1 boîte", alt:"1ère intention"},
-  {med:"racecadotril", presentation:"gélule 100 mg", posologie:"1 gélule x3/j avant les repas", quantite:"QSP 5 jours", alt:"alternative"}
+  {med:"diosmectite", presentation:"sachet", posologie:"1 sachet x3/j (doubler la dose au début)", duree:"QSP 7 jours", alt:"1ère intention"},
+  {med:"racecadotril", presentation:"gélule 100 mg", posologie:"1 gélule x3/j avant les repas", duree:"QSP 5 jours", alt:"alternative"}
 ]},
 { pathologie:"colopathie-fonctionnelle", lignes:[
-  {med:"trimebutine", presentation:"comprimé 100 mg / sirop", posologie:"1 cp ou 1 c.à.s x3/j", quantite:"1 boîte"},
-  {med:"phloroglucinol", presentation:"comprimé 80 mg", posologie:"2 cp x3/j", quantite:"1 boîte", alt:"alternative à la trimébutine"},
-  {med:"alverine-simeticone", presentation:"capsule", posologie:"1 cp x3/j au début des repas", quantite:"1 boîte"},
-  {med:"phloroglucinol", presentation:"association phloroglucinol + siméticone, gélule", posologie:"1 gélule x3/j", quantite:"1 boîte", alt:"si ballonnement + diarrhée prédominants"}
+  {med:"trimebutine", presentation:"comprimé 100 mg / sirop", posologie:"1 cp ou 1 c.à.s x3/j", duree:"QSP 7 jours"},
+  {med:"phloroglucinol", presentation:"comprimé 80 mg", posologie:"2 cp x3/j", duree:"QSP 7 jours", alt:"alternative à la trimébutine"},
+  {med:"alverine-simeticone", presentation:"capsule", posologie:"1 cp x3/j au début des repas", duree:"QSP 7 jours"},
+  {med:"phloroglucinol", presentation:"association phloroglucinol + siméticone, gélule", posologie:"1 gélule x3/j", duree:"QSP 7 jours", alt:"si ballonnement + diarrhée prédominants"}
 ]},
 { pathologie:"intoxication-alimentaire", lignes:[
-  {med:"metronidazole", presentation:"comprimé 500 mg", posologie:"1 cp x3/j", quantite:"QSP 7 jours"},
+  {med:"metronidazole", presentation:"comprimé 500 mg", posologie:"1 cp x3/j", duree:"QSP 7 jours"},
   {note:"+ traitement des troubles du transit + traitement des vomissements associés (voir pathologies correspondantes)"}
 ]},
 { pathologie:"crise-hemorroidaire", lignes:[
-  {med:"titanoreine-topique", presentation:"crème", posologie:"1 application x3/j", quantite:"1 boîte"},
-  {med:"diosmine-hesperidine", presentation:"comprimé 500 mg", posologie:"2 cp x3/j pendant 4 jours puis 1 cp x4/j pendant 3 jours", quantite:"QSP 7 jours"},
-  {med:"lactulose", presentation:"sachet", posologie:"selon transit", quantite:"1 boîte"}
+  {med:"titanoreine-topique", presentation:"crème", posologie:"1 application x3/j", duree:"QSP 7 jours"},
+  {med:"diosmine-hesperidine", presentation:"comprimé 500 mg", posologie:"2 cp x3/j pendant 4 jours puis 1 cp x4/j pendant 3 jours", duree:"QSP 7 jours"},
+  {med:"lactulose", presentation:"sachet", posologie:"selon transit", duree:"QSP 7 jours"}
 ]},
 { pathologie:"rgo", lignes:[
-  {med:"alginate-bicarbonate", presentation:"sirop / sachet", posologie:"2 c.à.c ou 1 sachet x3/j après les repas", quantite:"1 boîte"},
-  {med:"omeprazole", presentation:"gélule 20 mg", posologie:"1 gélule/j", quantite:"1 boîte", alt:"en cas d'échec du traitement local"}
+  {med:"alginate-bicarbonate", presentation:"sirop / sachet", posologie:"2 c.à.c ou 1 sachet x3/j après les repas", duree:"QSP 7 jours"},
+  {med:"omeprazole", presentation:"gélule 20 mg", posologie:"1 gélule/j", duree:"QSP 7 jours", alt:"en cas d'échec du traitement local"}
 ]},
 { pathologie:"vomissements", lignes:[
-  {med:"metoclopramide", presentation:"comprimé 10 mg / sirop", posologie:"1 cp ou 1 c.à.c x3/j", quantite:"1 boîte", note:"déconseillé chez le moins de 18 ans"},
-  {med:"domperidone", presentation:"sirop", posologie:"1 c.à.s x3/j, 15-30 min avant les repas", quantite:"1 flacon", alt:"alternative"}
+  {med:"metoclopramide", presentation:"comprimé 10 mg / sirop", posologie:"1 cp ou 1 c.à.c x3/j", duree:"QSP 7 jours", note:"déconseillé chez le moins de 18 ans"},
+  {med:"domperidone", presentation:"sirop", posologie:"1 c.à.s x3/j, 15-30 min avant les repas", duree:"QSP 7 jours", alt:"alternative"}
 ]},
 
 { pathologie:"grippe", lignes:[
-  {med:"biclotymol-lysozyme-enoxolone", presentation:"comprimé à sucer", posologie:"1 cp x4/j", quantite:"1 boîte"},
-  {med:"acide-ascorbique", presentation:"comprimé 500 mg", posologie:"1 à 2 cp/j", quantite:"1 boîte"},
-  {med:"oseltamivir", presentation:"gélule 75 mg", posologie:"1 cp x2/j", quantite:"QSP 5 jours", note:"si période de circulation du virus < 2 jours depuis le début des symptômes"}
+  {med:"biclotymol-lysozyme-enoxolone", presentation:"comprimé à sucer", posologie:"1 cp x4/j", duree:"QSP 7 jours"},
+  {med:"acide-ascorbique", presentation:"comprimé 500 mg", posologie:"1 à 2 cp/j", duree:"QSP 7 jours"},
+  {med:"oseltamivir", presentation:"gélule 75 mg", posologie:"1 cp x2/j", duree:"QSP 5 jours", note:"si période de circulation du virus < 2 jours depuis le début des symptômes"}
 ]},
 { pathologie:"toux-grasse", lignes:[
-  {med:"bromhexine", presentation:"sirop", posologie:"1 c.à.s x3/j", quantite:"1 flacon"}
+  {med:"bromhexine", presentation:"sirop", posologie:"1 c.à.s x3/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"crachats-purulents", lignes:[
-  {med:"amoxicilline-ac-clavulanique", presentation:"comprimé 1 g", posologie:"1 cp x3/j", quantite:"QSP 10 jours"},
-  {med:"erythromycine", presentation:"comprimé 500 mg", posologie:"2 cp x2/j", quantite:"QSP 10 jours", alt:"si allergie aux bêta-lactamines"}
+  {med:"amoxicilline-ac-clavulanique", presentation:"comprimé 1 g", posologie:"1 cp x3/j", duree:"QSP 10 jours"},
+  {med:"erythromycine", presentation:"comprimé 500 mg", posologie:"2 cp x2/j", duree:"QSP 10 jours", alt:"si allergie aux bêta-lactamines"}
 ]},
 { pathologie:"rhume", lignes:[
-  {med:"triprolidine-pseudoephedrine-paracetamol", presentation:"comprimé", posologie:"1 cp x3/j", quantite:"1 boîte"},
-  {med:"serum-sale-isotonique", presentation:"solution nasale", posologie:"2 gouttes dans chaque narine x4/j", quantite:"1 flacon"}
+  {med:"triprolidine-pseudoephedrine-paracetamol", presentation:"comprimé", posologie:"1 cp x3/j", duree:"QSP 7 jours"},
+  {med:"serum-sale-isotonique", presentation:"solution nasale", posologie:"2 gouttes dans chaque narine x4/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"asthme-benin", lignes:[
-  {med:"salbutamol", presentation:"aérosol doseur 100 µg", posologie:"1 à 2 bouffées à la demande, sans dépasser 8 bouffées/j", quantite:"1 flacon"}
+  {med:"salbutamol", presentation:"aérosol doseur 100 µg", posologie:"1 à 2 bouffées à la demande, sans dépasser 8 bouffées/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"angine", lignes:[
   {note:"Angine virale : association Paracétamol + comprimés à sucer antiseptiques (biclotymol + lysozyme + énoxolone)"},
-  {med:"benzathine-benzylpenicilline", presentation:"poudre injectable 1,2/0,6 MUI", posologie:"1 injection IM unique", quantite:"N = 1", note:"si angine à streptocoque (A.Strepto) confirmée/suspectée"},
-  {med:"phenoxymethylpenicilline", presentation:"comprimé 1 MUI", posologie:"1 cp x3/j", quantite:"10 jours", alt:"alternative orale"},
-  {med:"amoxicilline-ac-clavulanique", presentation:"comprimé", posologie:"selon poids/âge", quantite:"selon protocole", alt:"alternative"},
-  {med:"erythromycine", presentation:"comprimé", posologie:"selon protocole", quantite:"selon protocole", alt:"si allergie aux bêta-lactamines"},
-  {med:"azithromycine", presentation:"comprimé 250 mg", posologie:"1 cp x2/j", quantite:"QSP 3 jours", alt:"si allergie, alternative courte durée"}
+  {med:"benzathine-benzylpenicilline", presentation:"poudre injectable 1,2/0,6 MUI", posologie:"1 injection IM unique", duree:"Dose unique", note:"si angine à streptocoque (A.Strepto) confirmée/suspectée"},
+  {med:"phenoxymethylpenicilline", presentation:"comprimé 1 MUI", posologie:"1 cp x3/j", duree:"10 jours", alt:"alternative orale"},
+  {med:"amoxicilline-ac-clavulanique", presentation:"comprimé", posologie:"selon poids/âge", duree:"selon protocole", alt:"alternative"},
+  {med:"erythromycine", presentation:"comprimé", posologie:"selon protocole", duree:"selon protocole", alt:"si allergie aux bêta-lactamines"},
+  {med:"azithromycine", presentation:"comprimé 250 mg", posologie:"1 cp x2/j", duree:"QSP 3 jours", alt:"si allergie, alternative courte durée"}
 ]},
 { pathologie:"rhinite-allergique", lignes:[
-  {med:"fexofenadine", presentation:"comprimé 180 mg", posologie:"1 cp/j pendant toute la période d'exposition", quantite:"2 boîtes"},
-  {med:"dexchlorpheniramine", presentation:"comprimé 2 mg", posologie:"1 cp x3/j", quantite:"3 à 4 jours", alt:"alternative sédative"},
-  {med:"promethazine", presentation:"comprimé 25 mg", posologie:"1 cp x4/j", quantite:"3 à 4 jours", alt:"alternative sédative"},
-  {med:"fluticasone", presentation:"spray nasal", posologie:"1 pulvérisation/narine/j le matin", quantite:"1 flacon"}
+  {med:"fexofenadine", presentation:"comprimé 180 mg", posologie:"1 cp/j pendant toute la période d'exposition", duree:"QSP 1 mois"},
+  {med:"dexchlorpheniramine", presentation:"comprimé 2 mg", posologie:"1 cp x3/j", duree:"3 à 4 jours", alt:"alternative sédative"},
+  {med:"promethazine", presentation:"comprimé 25 mg", posologie:"1 cp x4/j", duree:"3 à 4 jours", alt:"alternative sédative"},
+  {med:"fluticasone", presentation:"spray nasal", posologie:"1 pulvérisation/narine/j le matin", duree:"QSP 7 jours"}
 ]},
 { pathologie:"bronchite-aigue", lignes:[
-  {med:"paracetamol", presentation:"comprimé 1 g", posologie:"1 cp x3/j", quantite:"1 boîte"},
+  {med:"paracetamol", presentation:"comprimé 1 g", posologie:"1 cp x3/j", duree:"QSP 7 jours"},
   {note:"+ traitement de la toux associée (voir toux sèche / toux grasse)"}
 ]},
 { pathologie:"toux-seche", lignes:[
-  {med:"oxomemazine", presentation:"sirop", posologie:"1 c.à.s x3/j", quantite:"1 flacon"},
-  {med:"sirop-plantes-expectorant", presentation:"sirop", posologie:"1 c.à.s x3/j", quantite:"1 flacon", alt:"alternative"},
-  {med:"dextromethorphane", presentation:"sirop", posologie:"1 c.à.c x3/j", quantite:"1 flacon", alt:"alternative"}
+  {med:"oxomemazine", presentation:"sirop", posologie:"1 c.à.s x3/j", duree:"QSP 7 jours"},
+  {med:"sirop-plantes-expectorant", presentation:"sirop", posologie:"1 c.à.s x3/j", duree:"QSP 7 jours", alt:"alternative"},
+  {med:"dextromethorphane", presentation:"sirop", posologie:"1 c.à.c x3/j", duree:"QSP 7 jours", alt:"alternative"}
 ]},
 
 { pathologie:"douleurs-menstruelles", lignes:[
-  {med:"phloroglucinol", presentation:"comprimé 80 mg", posologie:"2 cp x3/j", quantite:"1 boîte"}
+  {med:"phloroglucinol", presentation:"comprimé 80 mg", posologie:"2 cp x3/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"infections-genitales-basses", lignes:[
-  {med:"neomycine-polymyxine-nystatine", presentation:"capsule vaginale", posologie:"1 ovule/j le soir", quantite:"QSP 12 jours"}
+  {med:"neomycine-polymyxine-nystatine", presentation:"capsule vaginale", posologie:"1 ovule/j le soir", duree:"QSP 12 jours"}
 ]},
 { pathologie:"candidose-vaginale", lignes:[
-  {med:"econazole", presentation:"ovule 150 mg", posologie:"1 ovule/j le soir", quantite:"QSP 3 jours"}
+  {med:"econazole", presentation:"ovule 150 mg", posologie:"1 ovule/j le soir", duree:"QSP 3 jours"}
 ]},
 { pathologie:"infections-genitales-hautes", lignes:[
-  {med:"ciprofloxacine", presentation:"comprimé 500 mg", posologie:"1 cp x2/j", quantite:"QSP 10 jours"}
+  {med:"ciprofloxacine", presentation:"comprimé 500 mg", posologie:"1 cp x2/j", duree:"QSP 10 jours"}
 ]},
 { pathologie:"contraception-oestroprogestatif", lignes:[
-  {med:"norgestimate-ethinylestradiol", presentation:"comprimé", posologie:"1 comprimé/j à heure fixe pendant 21 jours puis arrêt de 7 jours entre chaque plaquette", quantite:"QSP 3 mois"}
+  {med:"norgestimate-ethinylestradiol", presentation:"comprimé", posologie:"1 comprimé/j à heure fixe pendant 21 jours puis arrêt de 7 jours entre chaque plaquette", duree:"QSP 3 mois"}
 ]},
 { pathologie:"contraception-progestatif", lignes:[
-  {med:"desogestrel", presentation:"comprimé", posologie:"1 comprimé/j à heure fixe, en continu", quantite:"QSP 3 mois"}
+  {med:"desogestrel", presentation:"comprimé", posologie:"1 comprimé/j à heure fixe, en continu", duree:"QSP 3 mois"}
 ]},
 { pathologie:"supplementation-fer", lignes:[
-  {med:"fer-acide-folique", presentation:"comprimé à sucer 100 mg", posologie:"1 cp/j", quantite:"QSP 3 mois"}
+  {med:"fer-acide-folique", presentation:"comprimé à sucer 100 mg", posologie:"1 cp/j", duree:"QSP 3 mois"}
 ]},
 
 { pathologie:"ivu-basses", lignes:[
-  {med:"ciprofloxacine", presentation:"comprimé 500 mg", posologie:"1 cp x2/j", quantite:"QSP 10 jours"},
-  {med:"nitroxoline", presentation:"comprimé 100 mg", posologie:"1 cp x3/j", quantite:"1 boîte"},
-  {med:"cefixime", presentation:"comprimé 200 mg", posologie:"1 cp x2/j", quantite:"QSP 8 jours", alt:"2ème intention, à adapter à l'antibiogramme de l'ECBU"}
+  {med:"ciprofloxacine", presentation:"comprimé 500 mg", posologie:"1 cp x2/j", duree:"QSP 10 jours"},
+  {med:"nitroxoline", presentation:"comprimé 100 mg", posologie:"1 cp x3/j", duree:"QSP 7 jours"},
+  {med:"cefixime", presentation:"comprimé 200 mg", posologie:"1 cp x2/j", duree:"QSP 8 jours", alt:"2ème intention, à adapter à l'antibiogramme de l'ECBU"}
 ]},
 { pathologie:"colique-nephretique", lignes:[
-  {med:"ketoprofene", presentation:"ampoule 100 mg", posologie:"1 injection/j en IM", quantite:"QSP 2 jours"},
-  {med:"phloroglucinol", presentation:"comprimé 80 mg", posologie:"2 cp x3/j", quantite:"1 boîte"}
+  {med:"ketoprofene", presentation:"ampoule 100 mg", posologie:"1 injection/j en IM", duree:"QSP 2 jours"},
+  {med:"phloroglucinol", presentation:"comprimé 80 mg", posologie:"2 cp x3/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"pyelonephrite", lignes:[
-  {med:"ciprofloxacine", presentation:"comprimé 500 mg", posologie:"1 cp x2/j", quantite:"QSP 10 jours"},
-  {med:"metronidazole", presentation:"comprimé 500 mg", posologie:"1 cp x3/j", quantite:"QSP 7 jours"},
-  {med:"gentamicine", presentation:"ampoule 80 mg", posologie:"1 injection/j en IM", quantite:"N = 2 à 5", note:"patient à fonction rénale normale uniquement"}
+  {med:"ciprofloxacine", presentation:"comprimé 500 mg", posologie:"1 cp x2/j", duree:"QSP 10 jours"},
+  {med:"metronidazole", presentation:"comprimé 500 mg", posologie:"1 cp x3/j", duree:"QSP 7 jours"},
+  {med:"gentamicine", presentation:"ampoule 80 mg", posologie:"1 injection/j en IM", duree:"2 à 5 jours", note:"patient à fonction rénale normale uniquement"}
 ]},
 
 { pathologie:"douleur-legere-moderee", lignes:[
-  {med:"paracetamol", presentation:"comprimé", posologie:"selon poids/âge", quantite:"selon protocole"},
-  {med:"acetylsalicylate-lysine", presentation:"sachet-dose", posologie:"selon poids/âge", quantite:"selon protocole", alt:"alternative"},
-  {med:"ibuprofene", presentation:"comprimé", posologie:"selon poids/âge", quantite:"selon protocole", alt:"alternative (AINS)"}
+  {med:"paracetamol", presentation:"comprimé", posologie:"selon poids/âge", duree:"selon protocole"},
+  {med:"acetylsalicylate-lysine", presentation:"sachet-dose", posologie:"selon poids/âge", duree:"selon protocole", alt:"alternative"},
+  {med:"ibuprofene", presentation:"comprimé", posologie:"selon poids/âge", duree:"selon protocole", alt:"alternative (AINS)"}
 ]},
 { pathologie:"douleur-moderee-severe", lignes:[
-  {med:"tramadol-paracetamol", presentation:"comprimé", posologie:"1 cp x2/j", quantite:"1 boîte"},
-  {med:"tramadol", presentation:"comprimé 50 mg", posologie:"1 cp x3/j", quantite:"1 boîte", alt:"alternative"}
+  {med:"tramadol-paracetamol", presentation:"comprimé", posologie:"1 cp x2/j", duree:"QSP 7 jours"},
+  {med:"tramadol", presentation:"comprimé 50 mg", posologie:"1 cp x3/j", duree:"QSP 7 jours", alt:"alternative"}
 ]},
 
 { pathologie:"hta", lignes:[
-  {med:"captopril", presentation:"comprimé 25 mg", posologie:"1 cp x2/j (à adapter selon la réponse tensionnelle)", quantite:"1 boîte"},
-  {med:"nicardipine", presentation:"comprimé 20 mg", posologie:"1 cp x3/j avant les repas", quantite:"1 boîte", alt:"alternative"},
-  {med:"propranolol", presentation:"comprimé 40 mg / LP 160 mg", posologie:"2 cp x2/j (ou 1 cp LP le matin)", quantite:"1 boîte", alt:"alternative"}
+  {med:"captopril", presentation:"comprimé 25 mg", posologie:"1 cp x2/j (à adapter selon la réponse tensionnelle)", duree:"QSP 7 jours"},
+  {med:"nicardipine", presentation:"comprimé 20 mg", posologie:"1 cp x3/j avant les repas", duree:"QSP 7 jours", alt:"alternative"},
+  {med:"propranolol", presentation:"comprimé 40 mg / LP 160 mg", posologie:"2 cp x2/j (ou 1 cp LP le matin)", duree:"QSP 7 jours", alt:"alternative"}
 ]},
 
 { pathologie:"cephalees-migraine", lignes:[
-  {med:"acetylsalicylate-lysine", presentation:"comprimé 1 g (aspirine)", posologie:"1 cp/j", quantite:"1 boîte"},
-  {med:"ibuprofene", presentation:"comprimé 200 mg", posologie:"1 cp, à renouveler après 6h si besoin", quantite:"1 boîte", alt:"alternative"},
-  {med:"pizotifene", presentation:"comprimé 0,5 mg", posologie:"titration progressive : 1 cp/j (j1-3), 1 cp x2/j (j1-6), puis 1 cp x3/j à partir du 7e jour", quantite:"1 boîte", alt:"en cas d'échec, traitement de fond"},
-  {med:"eletriptan", presentation:"comprimé 40 mg", posologie:"1 cp, à renouveler après 2h si besoin (max 2 cp)", quantite:"1 boîte", alt:"traitement de crise en cas d'échec des antalgiques simples"}
+  {med:"acetylsalicylate-lysine", presentation:"comprimé 1 g (aspirine)", posologie:"1 cp/j", duree:"QSP 7 jours"},
+  {med:"ibuprofene", presentation:"comprimé 200 mg", posologie:"1 cp, à renouveler après 6h si besoin", duree:"QSP 7 jours", alt:"alternative"},
+  {med:"pizotifene", presentation:"comprimé 0,5 mg", posologie:"titration progressive : 1 cp/j (j1-3), 1 cp x2/j (j1-6), puis 1 cp x3/j à partir du 7e jour", duree:"QSP 7 jours", alt:"en cas d'échec, traitement de fond"},
+  {med:"eletriptan", presentation:"comprimé 40 mg", posologie:"1 cp, à renouveler après 2h si besoin (max 2 cp)", duree:"QSP 7 jours", alt:"traitement de crise en cas d'échec des antalgiques simples"}
 ]},
 { pathologie:"insomnie-occasionnelle", lignes:[
-  {med:"promethazine", presentation:"comprimé 25 mg", posologie:"1/2 cp, 15-30 min avant le coucher", quantite:"1 boîte"},
-  {med:"hydroxyzine", presentation:"comprimé 100 mg", posologie:"1 cp le soir avant le coucher", quantite:"1 boîte", alt:"2ème intention"},
-  {med:"zolpidem", presentation:"comprimé 10 mg", posologie:"1 cp le soir avant le coucher", quantite:"QSP 2 à 5 jours", alt:"insomnie sévère, cure très courte"}
+  {med:"promethazine", presentation:"comprimé 25 mg", posologie:"1/2 cp, 15-30 min avant le coucher", duree:"QSP 7 jours"},
+  {med:"hydroxyzine", presentation:"comprimé 100 mg", posologie:"1 cp le soir avant le coucher", duree:"QSP 7 jours", alt:"2ème intention"},
+  {med:"zolpidem", presentation:"comprimé 10 mg", posologie:"1 cp le soir avant le coucher", duree:"QSP 2 à 5 jours", alt:"insomnie sévère, cure très courte"}
 ]},
 { pathologie:"anxiete-courte-duree", lignes:[
-  {med:"sulpiride", presentation:"sirop / gélule 50 mg", posologie:"1 c.à.c x3/j (ou 1 gélule/j)", quantite:"1 flacon, max 1 mois"}
+  {med:"sulpiride", presentation:"sirop / gélule 50 mg", posologie:"1 c.à.c x3/j (ou 1 gélule/j)", duree:"1 flacon, max 1 mois"}
 ]},
 
 { pathologie:"lombalgie-entorse", lignes:[
-  {med:"diclofenac", presentation:"comprimé 50 mg (ou LP 75/100 mg)", posologie:"1 cp x2/j (ou 1 cp LP/j)", quantite:"QSP 5 jours"},
-  {med:"ibuprofene", presentation:"comprimé 200 mg", posologie:"1 à 2 cp x3/j", quantite:"1 boîte", alt:"alternative"},
-  {med:"ketoprofene", presentation:"gélule LP 100 mg", posologie:"1 cp/j", quantite:"1 boîte", alt:"alternative"},
-  {med:"diclofenac", presentation:"pommade (diclofénac ou ibuprofène gel)", posologie:"1 application x3/j", quantite:"1 tube"},
-  {med:"omeprazole", presentation:"gélule", posologie:"selon protocole", quantite:"1 boîte", note:"à ajouter si antécédent d'ulcère ou âge > 65 ans (protection gastrique)"}
+  {med:"diclofenac", presentation:"comprimé 50 mg (ou LP 75/100 mg)", posologie:"1 cp x2/j (ou 1 cp LP/j)", duree:"QSP 5 jours"},
+  {med:"ibuprofene", presentation:"comprimé 200 mg", posologie:"1 à 2 cp x3/j", duree:"QSP 7 jours", alt:"alternative"},
+  {med:"ketoprofene", presentation:"gélule LP 100 mg", posologie:"1 cp/j", duree:"QSP 7 jours", alt:"alternative"},
+  {med:"diclofenac", presentation:"pommade (diclofénac ou ibuprofène gel)", posologie:"1 application x3/j", duree:"QSP 7 jours"},
+  {med:"omeprazole", presentation:"gélule", posologie:"selon protocole", duree:"QSP 7 jours", note:"à ajouter si antécédent d'ulcère ou âge > 65 ans (protection gastrique)"}
 ]},
 { pathologie:"douleur-musculaire-tendineuse", lignes:[
-  {med:"algesal-topique", presentation:"crème", posologie:"1 application x3/j", quantite:"1 tube"}
+  {med:"algesal-topique", presentation:"crème", posologie:"1 application x3/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"varices-mi", lignes:[
-  {med:"diosmine-hesperidine", presentation:"comprimé", posologie:"1 cp x2/j au moment des repas", quantite:"1 boîte"}
+  {med:"diosmine-hesperidine", presentation:"comprimé", posologie:"1 cp x2/j au moment des repas", duree:"QSP 7 jours"}
 ]},
 { pathologie:"torticolis", lignes:[
-  {med:"tolperisone", presentation:"comprimé 150 mg", posologie:"1 cp le soir (jusqu'à x3/j selon besoin)", quantite:"1 boîte"}
+  {med:"tolperisone", presentation:"comprimé 150 mg", posologie:"1 cp le soir (jusqu'à x3/j selon besoin)", duree:"QSP 7 jours"}
 ]},
 
 { pathologie:"conjonctivite-bacterienne", lignes:[
-  {med:"rifamycine-collyre", presentation:"collyre / pommade", posologie:"1 goutte x4/j", quantite:"QSP 7 jours"},
-  {med:"serum-sale-isotonique", presentation:"collyre unidose", posologie:"1 goutte x4/j", quantite:"1 flacon"}
+  {med:"rifamycine-collyre", presentation:"collyre / pommade", posologie:"1 goutte x4/j", duree:"QSP 7 jours"},
+  {med:"serum-sale-isotonique", presentation:"collyre unidose", posologie:"1 goutte x4/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"conjonctivite-virale", lignes:[
-  {med:"picloxydine", presentation:"collyre", posologie:"1 goutte/œil x4/j", quantite:"1 flacon"},
-  {med:"serum-sale-isotonique", presentation:"collyre unidose", posologie:"1 goutte x4/j", quantite:"1 flacon"}
+  {med:"picloxydine", presentation:"collyre", posologie:"1 goutte/œil x4/j", duree:"QSP 7 jours"},
+  {med:"serum-sale-isotonique", presentation:"collyre unidose", posologie:"1 goutte x4/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"conjonctivite-allergique", lignes:[
-  {med:"acide-n-acetyl-aspartyl-glutamique", presentation:"collyre", posologie:"1 goutte/œil x3-4/j", quantite:"1 flacon"},
-  {med:"fexofenadine", presentation:"comprimé 180 mg", posologie:"1 cp/j pendant toute la période d'exposition", quantite:"2 boîtes"}
+  {med:"acide-n-acetyl-aspartyl-glutamique", presentation:"collyre", posologie:"1 goutte/œil x3-4/j", duree:"QSP 7 jours"},
+  {med:"fexofenadine", presentation:"comprimé 180 mg", posologie:"1 cp/j pendant toute la période d'exposition", duree:"QSP 1 mois"}
 ]},
 
 { pathologie:"allergie-cutanee", lignes:[
-  {med:"fexofenadine", presentation:"comprimé 180 mg", posologie:"1 cp/j pendant toute la période d'exposition", quantite:"2 boîtes"},
-  {med:"dexchlorpheniramine", presentation:"comprimé 2 mg", posologie:"1 cp x3/j", quantite:"3 à 4 jours", alt:"alternative"},
-  {med:"promethazine", presentation:"comprimé 25 mg", posologie:"1 cp x4/j", quantite:"3 à 4 jours", alt:"alternative"}
+  {med:"fexofenadine", presentation:"comprimé 180 mg", posologie:"1 cp/j pendant toute la période d'exposition", duree:"QSP 1 mois"},
+  {med:"dexchlorpheniramine", presentation:"comprimé 2 mg", posologie:"1 cp x3/j", duree:"3 à 4 jours", alt:"alternative"},
+  {med:"promethazine", presentation:"comprimé 25 mg", posologie:"1 cp x4/j", duree:"3 à 4 jours", alt:"alternative"}
 ]},
 { pathologie:"irritation-cutanee-brulure", lignes:[
-  {med:"huile-foie-morue-oxyde-zinc", presentation:"pommade", posologie:"1 application x2 à 3/j", quantite:"1 tube"}
+  {med:"huile-foie-morue-oxyde-zinc", presentation:"pommade", posologie:"1 application x2 à 3/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"prevention-plaie", lignes:[
-  {med:"cefalexine", presentation:"comprimé 500 mg", posologie:"2 cp x2/j", quantite:"QSP 10 jours"},
-  {med:"pristinamycine", presentation:"comprimé 500 mg", posologie:"2 cp x2/j", quantite:"QSP 10 jours", note:"chez le patient diabétique"}
+  {med:"cefalexine", presentation:"comprimé 500 mg", posologie:"2 cp x2/j", duree:"QSP 10 jours"},
+  {med:"pristinamycine", presentation:"comprimé 500 mg", posologie:"2 cp x2/j", duree:"QSP 10 jours", note:"chez le patient diabétique"}
 ]},
 { pathologie:"amelioration-cicatrices", lignes:[
-  {med:"gel-silicone-cicatrices", presentation:"gel", posologie:"1 application x2/j", quantite:"QSP 2 mois"}
+  {med:"gel-silicone-cicatrices", presentation:"gel", posologie:"1 application x2/j", duree:"QSP 2 mois"}
 ]},
 { pathologie:"intertrigo", lignes:[
-  {med:"miconazole", presentation:"crème 2%", posologie:"1 application x2/j", quantite:"QSP 21 jours"},
-  {med:"econazole", presentation:"crème 1%", posologie:"1 application x2/j", quantite:"QSP 21 jours", alt:"alternative"}
+  {med:"miconazole", presentation:"crème 2%", posologie:"1 application x2/j", duree:"QSP 21 jours"},
+  {med:"econazole", presentation:"crème 1%", posologie:"1 application x2/j", duree:"QSP 21 jours", alt:"alternative"}
 ]},
 { pathologie:"mycose-buccale", lignes:[
-  {med:"miconazole", presentation:"gel buccal 2%", posologie:"1 application x2/j", quantite:"1 tube"}
+  {med:"miconazole", presentation:"gel buccal 2%", posologie:"1 application x2/j", duree:"QSP 7 jours"}
 ]},
 { pathologie:"aphtes-gingivite", lignes:[
-  {med:"salicylate-methyle", presentation:"solution pour bain de bouche", posologie:"1 c.à.s dans 1 verre d'eau, x2 à 3/j (ne pas avaler)", quantite:"1 flacon"}
+  {med:"salicylate-methyle", presentation:"solution pour bain de bouche", posologie:"1 c.à.s dans 1 verre d'eau, x2 à 3/j (ne pas avaler)", duree:"QSP 7 jours"}
 ]},
 
 { pathologie:"diabete-obese", lignes:[
-  {med:"metformine", presentation:"comprimé 500 ou 850 mg", posologie:"1 cp x2 à 3/j (à adapter selon la glycémie)", quantite:"QSP 1 mois"}
+  {med:"metformine", presentation:"comprimé 500 ou 850 mg", posologie:"1 cp x2 à 3/j (à adapter selon la glycémie)", duree:"QSP 1 mois"}
 ]},
 { pathologie:"diabete-poids-normal", lignes:[
-  {med:"glimepiride", presentation:"comprimé 1 mg", posologie:"1 cp/j", quantite:"QSP 1 mois"}
+  {med:"glimepiride", presentation:"comprimé 1 mg", posologie:"1 cp/j", duree:"QSP 1 mois"}
 ]},
 { pathologie:"hypercholesterolemie", lignes:[
-  {med:"atorvastatine", presentation:"comprimé 10 mg", posologie:"1 à 2 cp/j", quantite:"QSP 1 mois"},
-  {med:"simvastatine", presentation:"comprimé 20 mg", posologie:"1 cp/j le soir", quantite:"QSP 1 mois", alt:"alternative"}
+  {med:"atorvastatine", presentation:"comprimé 10 mg", posologie:"1 à 2 cp/j", duree:"QSP 1 mois"},
+  {med:"simvastatine", presentation:"comprimé 20 mg", posologie:"1 cp/j le soir", duree:"QSP 1 mois", alt:"alternative"}
 ]}
 ];
